@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(tasklist:*)",
+      "Bash(taskkill /F /PID 17552)",
+      "Bash(taskkill //F //PID 17552)",
+      "Bash(npm run dev:*)"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+# Commands to Push to GitHub
+# GitHub Username: shadowmarketai
+# Repository: shadow-market-website
+
+# Step 1: Navigate to project directory
+cd D:\SHADOW-MARKET\claude-agents\shadow-market-website
+
+# Step 2: Add GitHub remote
+git remote add origin https://github.com/shadowmarketai/shadow-market-website.git
+
+# Step 3: Rename branch to main
+git branch -M main
+
+# Step 4: Push to GitHub
+git push -u origin main
+
+# That's it! Your code will be uploaded to GitHub.
