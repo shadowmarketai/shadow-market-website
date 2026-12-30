@@ -145,6 +145,10 @@ export function Footer() {
               </Link>
             </div>
           </div>
+          <p className="text-center text-white/60 text-xs mt-4">
+            {SITE_CONFIG.legal.entity} is a {SITE_CONFIG.legal.type.toLowerCase()} (Proprietor: {SITE_CONFIG.legal.proprietor})
+            {SITE_CONFIG.legal.gstin ? ` · GSTIN ${SITE_CONFIG.legal.gstin}` : ""}
+          </p>
           <p className="text-center text-white/40 text-xs mt-4">
             Powered by 24 Expert AI Agents | Built with Next.js 15 & AI
           </p>

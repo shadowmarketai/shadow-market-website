@@ -139,33 +139,6 @@ export default function BookPage() {
           </div>
         </div>
       </section>
-
-      {/* Trust Signals */}
-      <section className="pb-20 px-4">
-        <div className="max-w-5xl mx-auto text-center">
-          <div className="bg-gradient-to-r from-purple-600 to-blue-600 rounded-2xl p-8 md:p-12 text-white">
-            <h2 className="text-3xl font-bold mb-4">Trusted by 80+ Businesses</h2>
-            <p className="text-lg mb-6 opacity-90">
-              Join businesses across Coimbatore and Tamil Nadu who trust Shadow Market for
-              their digital growth.
-            </p>
-            <div className="flex flex-wrap justify-center gap-8 text-center">
-              <div>
-                <div className="text-4xl font-bold">4.9⭐</div>
-                <div className="text-sm opacity-90">Google Rating</div>
-              </div>
-              <div>
-                <div className="text-4xl font-bold">80+</div>
-                <div className="text-sm opacity-90">Happy Clients</div>
-              </div>
-              <div>
-                <div className="text-4xl font-bold">150+</div>
-                <div className="text-sm opacity-90">Projects Completed</div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
     </main>
   );
 }

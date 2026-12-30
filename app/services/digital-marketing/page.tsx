@@ -44,7 +44,6 @@ export default function DigitalMarketingPage() {
         "Retargeting strategies",
         "ROI tracking & reporting"
       ],
-      results: "Average 3-5x ROAS for our clients"
     },
     {
       icon: <Search className="w-10 h-10" />,
@@ -59,7 +58,6 @@ export default function DigitalMarketingPage() {
         "Shopping ads for e-commerce",
         "Conversion tracking & optimization"
       ],
-      results: "Average 25% reduction in cost-per-lead"
     },
     {
       icon: <Instagram className="w-10 h-10" />,
@@ -74,7 +72,6 @@ export default function DigitalMarketingPage() {
         "Social listening & insights",
         "Growth & engagement tactics"
       ],
-      results: "Average 200%+ follower growth in 6 months"
     },
     {
       icon: <TrendingUp className="w-10 h-10" />,
@@ -89,7 +86,6 @@ export default function DigitalMarketingPage() {
         "Local SEO for Coimbatore",
         "Performance tracking"
       ],
-      results: "Average 150% increase in organic traffic"
     }
   ];
 
@@ -199,11 +195,6 @@ export default function DigitalMarketingPage() {
                   ))}
                 </ul>
 
-                <div className="bg-[hsl(var(--muted))] rounded-lg p-4">
-                  <p className="text-sm font-semibold text-[hsl(var(--foreground))]">
-                    {service.results}
-                  </p>
-                </div>
               </div>
             ))}
           </div>
@@ -232,7 +223,7 @@ export default function DigitalMarketingPage() {
               {
                 icon: <Users className="w-10 h-10" />,
                 title: "Expert Team",
-                description: "Certified specialists in Meta Ads, Google Ads, and SEO with years of experience."
+                description: "Specialists who run Meta Ads, Google Ads and SEO work every day."
               },
               {
                 icon: <DollarSign className="w-10 h-10" />,

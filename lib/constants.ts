@@ -4,6 +4,13 @@ export const SITE_CONFIG = {
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://shadowmarket.ai",
   description: "Digital Marketing Meets AI Development - Your Complete Growth Partner in Coimbatore. We transform shadows into beacons of opportunity through innovative digital strategies and AI-powered solutions.",
   tagline: "Digital Marketing Meets AI Development",
+  legal: {
+    entity: "Shadow Market",
+    type: "Sole proprietorship",
+    proprietor: "M. Kiruthika",
+    // GSTIN is shown in the footer and policies only when set here.
+    gstin: "",
+  },
   location: {
     city: "Coimbatore",
     state: "Tamil Nadu",
@@ -37,13 +44,6 @@ export const SITE_CONFIG = {
       image: "/images/team/kiruthika.jpg",
     }
   ],
-  stats: {
-    projectsCompleted: 150,
-    clientsSatisfied: 80,
-    aiAgents: 24,
-    teamSize: 15,
-    yearsExperience: 5,
-  },
   achievements: {
     awardsCount: 2,
     recentAward: "Best Digital Marketing Agency - TNDS 2025",
@@ -99,7 +99,7 @@ export const KEYWORDS = {
 } as const;
 
 export const USP = [
-  "Only agency in Coimbatore offering both Marketing & AI Development",
+  "Marketing and AI development from one team in Coimbatore",
   "24 Expert AI Agents working for your project",
   "From concept to launch - complete digital solutions",
   "Local team, global standards",

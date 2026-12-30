@@ -20,7 +20,7 @@ export function Hero() {
           <div className="inline-flex items-center space-x-2 bg-white/20 backdrop-blur-md rounded-full px-6 py-3 mb-8 animate-fade-in">
             <Sparkles className="w-5 h-5 text-white" />
             <span className="text-white font-medium">
-              Coimbatore's First AI-Powered Marketing & Development Agency
+              AI-Powered Marketing & Development Agency in Coimbatore
             </span>
           </div>
 
@@ -62,23 +62,6 @@ export function Hero() {
                 View Our Work
               </Button>
             </Link>
-          </div>
-
-          {/* Stats */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto animate-fade-in delay-500">
-            {[
-              { label: "Projects Completed", value: `${SITE_CONFIG.stats.projectsCompleted}+` },
-              { label: "Happy Clients", value: `${SITE_CONFIG.stats.clientsSatisfied}+` },
-              { label: "AI Agents", value: SITE_CONFIG.stats.aiAgents },
-              { label: "Team Members", value: `${SITE_CONFIG.stats.teamSize}+` },
-            ].map((stat, index) => (
-              <div key={index} className="text-center">
-                <div className="text-4xl md:text-5xl font-bold text-white mb-2">
-                  {stat.value}
-                </div>
-                <div className="text-sm text-white/70">{stat.label}</div>
-              </div>
-            ))}
           </div>
 
           {/* USP Badge */}

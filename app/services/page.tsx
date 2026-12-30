@@ -184,7 +184,7 @@ export default function ServicesPage() {
               Why Choose SHADOW MARKET?
             </h2>
             <p className="text-xl text-[hsl(var(--muted-foreground))]">
-              The only agency in Coimbatore offering complete digital solutions
+              Marketing and development from one team in Coimbatore
             </p>
           </div>
 
@@ -211,8 +211,8 @@ export default function ServicesPage() {
                 emoji: "🌏"
               },
               {
-                title: "Proven Track Record",
-                description: "150+ successful projects, 80+ satisfied clients, and crores in revenue generated.",
+                title: "Work You Can Check",
+                description: "Campaigns and software in daily use by businesses in Tamil Nadu. Ask us for references in your industry.",
                 emoji: "📈"
               },
               {

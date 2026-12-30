@@ -46,7 +46,6 @@ export default function AIDevelopmentPage() {
         "API development & integrations"
       ],
       tech: "Next.js, React, TypeScript, Tailwind CSS",
-      results: "99.9% uptime for our applications"
     },
     {
       icon: <Smartphone className="w-10 h-10" />,
@@ -62,7 +61,6 @@ export default function AIDevelopmentPage() {
         "Ongoing maintenance & updates"
       ],
       tech: "React Native, Swift, Kotlin, Flutter",
-      results: "4.5+ star average app ratings"
     },
     {
       icon: <Rocket className="w-10 h-10" />,
@@ -78,7 +76,6 @@ export default function AIDevelopmentPage() {
         "Scalable cloud infrastructure"
       ],
       tech: "Next.js, PostgreSQL, Stripe, AWS/Vercel",
-      results: "Platforms serving 10,000+ users"
     },
     {
       icon: <Bot className="w-10 h-10" />,
@@ -94,7 +91,6 @@ export default function AIDevelopmentPage() {
         "Analytics & conversation insights"
       ],
       tech: "Claude AI, GPT-4, LangChain, Vector DBs",
-      results: "70% reduction in support tickets"
     },
     {
       icon: <Zap className="w-10 h-10" />,
@@ -110,7 +106,6 @@ export default function AIDevelopmentPage() {
         "Custom API connections"
       ],
       tech: "n8n, Zapier, Make.com, APIs",
-      results: "Save 20+ hours per week"
     },
     {
       icon: <Database className="w-10 h-10" />,
@@ -126,7 +121,6 @@ export default function AIDevelopmentPage() {
         "Comprehensive API documentation"
       ],
       tech: "Node.js, Python, PostgreSQL, MongoDB",
-      results: "APIs handling 1M+ requests/day"
     }
   ];
 
@@ -260,11 +254,6 @@ export default function AIDevelopmentPage() {
                   </p>
                 </div>
 
-                <div className="bg-gradient-to-r from-[hsl(var(--accent))] to-[hsl(var(--cyan))] rounded-lg p-4 text-white">
-                  <p className="text-sm font-semibold">
-                    {service.results}
-                  </p>
-                </div>
               </div>
             ))}
           </div>
