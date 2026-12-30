@@ -64,23 +64,6 @@ export function Hero() {
             </Link>
           </div>
 
-          {/* Stats */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto animate-fade-in delay-500">
-            {[
-              { label: "Projects Completed", value: `${SITE_CONFIG.stats.projectsCompleted}+` },
-              { label: "Happy Clients", value: `${SITE_CONFIG.stats.clientsSatisfied}+` },
-              { label: "AI Agents", value: SITE_CONFIG.stats.aiAgents },
-              { label: "Team Members", value: `${SITE_CONFIG.stats.teamSize}+` },
-            ].map((stat, index) => (
-              <div key={index} className="text-center">
-                <div className="text-4xl md:text-5xl font-bold text-white mb-2">
-                  {stat.value}
-                </div>
-                <div className="text-sm text-white/70">{stat.label}</div>
-              </div>
-            ))}
-          </div>
-
           {/* USP Badge */}
           <div className="mt-12 inline-block bg-white/10 backdrop-blur-md rounded-2xl px-6 py-4 animate-fade-in delay-700">
             <p className="text-white/90 text-sm font-medium">

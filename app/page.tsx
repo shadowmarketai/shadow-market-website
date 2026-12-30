@@ -153,8 +153,8 @@ export default function HomePage() {
                 icon: "⚡",
               },
               {
-                title: "Proven Results",
-                description: "150+ projects delivered, ₹100+ crores in client revenue generated. Our work speaks for itself.",
+                title: "Work You Can Check",
+                description: "Campaigns and software in daily use by businesses in Tamil Nadu. Ask us for references in your industry.",
                 icon: "📈",
               },
               {

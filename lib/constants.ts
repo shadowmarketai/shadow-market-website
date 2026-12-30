@@ -44,13 +44,6 @@ export const SITE_CONFIG = {
       image: "/images/team/kiruthika.jpg",
     }
   ],
-  stats: {
-    projectsCompleted: 150,
-    clientsSatisfied: 80,
-    aiAgents: 24,
-    teamSize: 15,
-    yearsExperience: 5,
-  },
   achievements: {
     awardsCount: 2,
     recentAward: "Best Digital Marketing Agency - TNDS 2025",
