@@ -11,7 +11,6 @@ import { ClarityWrapper } from "@/components/analytics/ClarityWrapper";
 import { AnalyticsTrackers } from "@/components/analytics/AnalyticsTrackers";
 import { ExitIntentPopup } from "@/components/conversion/ExitIntentPopup";
 import { StickyCTABar } from "@/components/conversion/StickyCTABar";
-import { TrustSignals } from "@/components/conversion/TrustSignals";
 import { TawkToChat } from "@/components/chat/TawkToChat";
 import { generateMetadata as generateSEOMetadata, generateLocalBusinessSchema, generateOrganizationSchema } from "@/lib/seo";
 import { SITE_CONFIG } from "@/lib/constants";
@@ -62,7 +61,6 @@ export default function RootLayout({
         {/* Conversion Optimization */}
         <WhatsAppButton />
         <StickyCTABar />
-        <TrustSignals />
         <ExitIntentPopup />
 
         {/* Analytics & Tracking */}

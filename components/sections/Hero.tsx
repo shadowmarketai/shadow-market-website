@@ -20,7 +20,7 @@ export function Hero() {
           <div className="inline-flex items-center space-x-2 bg-white/20 backdrop-blur-md rounded-full px-6 py-3 mb-8 animate-fade-in">
             <Sparkles className="w-5 h-5 text-white" />
             <span className="text-white font-medium">
-              Coimbatore's First AI-Powered Marketing & Development Agency
+              AI-Powered Marketing & Development Agency in Coimbatore
             </span>
           </div>
 

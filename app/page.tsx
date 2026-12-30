@@ -126,7 +126,7 @@ export default function HomePage() {
               Why Choose SHADOW MARKET?
             </h2>
             <p className="text-xl text-[hsl(var(--muted-foreground))] max-w-2xl mx-auto">
-              The only agency in Coimbatore offering complete digital solutions
+              Marketing and development from one team in Coimbatore
             </p>
           </div>
 
